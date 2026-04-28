@@ -1,0 +1,199 @@
+nav {
+  display: flex;
+  align-items: center;
+  padding:2px;
+  position: sticky;
+  background-color: rgb(0, 0, 0);
+  width:90%;
+  top: 0;
+}
+
+h1{
+  color: var(---color-principal);
+}
+
+.menu {
+  margin-left: auto; 
+}
+
+.logo {
+  width: 40px;
+  border-radius: 20%;
+}
+
+ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.fondo_seccion {
+    background-image: linear-gradient(rgba(117, 11, 11, 0.5), rgba(15, 4, 4, 0.5)), url("img-5.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+body {
+  font-family: "Sekuya", system-ui;
+  font-weight:400;
+  font-style: normal;
+  color:rgb(248, 248, 248);
+
+}
+
+
+.menu a {
+    color: rgb(248, 248, 248);
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.menu a:hover {
+    color: rgb(0, 0, 0);
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+}
+
+.h1_class {
+  position: absolute;
+    font-size: 60px;
+    color: #fafafa;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.flex_class {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
+    color: #ffffff;
+}
+
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 4rem;
+}
+
+.titulo {
+    font-size: 2rem;
+    color: #ffffff;
+    text-align: center;
+    margin-top: 20px;
+}
+
+p {
+    font-size: 1rem;
+    color: #fdfdfd;
+    text-align: justify;
+    margin-top: 30px;
+    
+}
+
+
+.imagen_class {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagen_class img {
+    width: 400px;
+    height: auto;
+    margin: 3rem;
+    padding: 25px;
+    border-radius: 40px;
+    border: 2px solid #078a60;
+    box-shadow: 10px 10px 15px  #02af93c8;
+}
+
+
+.caja_class {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.titulo-banda {
+    font-size: 1.5rem
+
+}
+
+.item {
+    text-align: center;
+    padding: 1rem;
+    margin-bottom: 4rem;
+    border: 2px solid #078a60;
+    border-radius: 30px;
+    box-shadow: 5px 10px 10px #02af93c8(255, 12, 126, 0.466);
+}
+
+.item img {
+    width: 80%;
+    height: 80%;
+    border-radius: 20px;
+    border: 5px solid #078a60;
+    box-shadow: 5px 5px 10px #02af93c8(255, 2, 120, 0.466)
+}
+
+section {
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+.fotos_banda{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.item {
+    text-align: center;
+    padding: 1rem;
+    margin-bottom: 4rem;
+    border: 2px solid #078a60;
+    border-radius: 30px;
+    box-shadow: 10px 15px 15px #02af93c8;
+}
+
+.item img {
+    width: 80%;
+    height: 80%;
+    border-radius: 20px;
+    border: 5px solid #078a60;
+    box-shadow: 10px 15px 15px #02af93c8;
+}
+
+@media(max-width:1080px){
+.fotos_mascotas{ grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+.item {
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+}
+
+@media(max-width:600px){
+.fotos_mascotas{ grid-template-columns: repeat(1, 1fr);
+    gap: 0;
+}
+.item {
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+}
+
+
+
+
+
